@@ -1,0 +1,12 @@
+# Zensical build output (rebuilt by GitHub Actions)
+site/
+
+# Zensical local build cache
+.cache/
+
+# Claude Code local files (worktrees, dev-server config)
+.claude/
+
+# Python virtualenv (in case it ever lives in-repo)
+.venv/
+venv/

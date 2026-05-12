@@ -1,0 +1,56 @@
+[project]
+site_name = "Rami Khashmel"
+site_description = "Forensic Video Examiner — AI-Generated & Synthetic Media Authentication"
+site_author = "Rami Khashmel"
+site_url = "https://ramikhashmel.github.io/"
+copyright = "Copyright &copy; 2026 Rami Khashmel"
+repo_url = "https://github.com/ramikhashmel"
+repo_name = "ramikhashmel"
+nav = [
+  { "Home" = "index.md" },
+  { "RK Tools" = [
+    { "Overview" = "tools/index.md" },
+    { "SyntheticTrace" = "tools/synthetictrace.md" },
+    { "ForensicELA" = "tools/forensicela.md" },
+    { "VoiceForge-Detect" = "tools/voiceforge-detect.md" },
+    { "ContainerForensics" = "tools/containerforensics.md" },
+    { "DeepArtifactDB" = "tools/deepartifactdb.md" },
+    { "SynthReportGen" = "tools/synthreportgen.md" },
+  ]},
+  { "Blog" = "blog/index.md" },
+  { "About" = "about.md" },
+]
+
+[project.theme]
+name = "material"
+features = [
+  "navigation.tabs",
+  "navigation.sections",
+  "navigation.top",
+  "search.suggest",
+  "search.highlight",
+  "content.code.copy",
+  "content.code.annotate",
+]
+
+[project.theme.icon]
+repo = "material/github"
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "blue-grey"
+accent = "blue"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "blue-grey"
+accent = "blue"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to light mode"
+
+[[project.extra.social]]
+icon = "material/github"
+link = "https://github.com/ramikhashmel"
+name = "GitHub"
