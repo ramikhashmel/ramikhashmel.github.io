@@ -1,6 +1,6 @@
 [project]
 site_name = "Rami Khashmel"
-site_description = "Forensic Video Examiner — AI-Generated & Synthetic Media Authentication"
+site_description = "Forensic video and multimedia authentication practitioner building open-source tools for deepfake detection, video provenance analysis, and methodology-documented forensic review."
 site_author = "Rami Khashmel"
 site_url = "https://ramikhashmel.github.io/"
 copyright = "Copyright &copy; 2026 Rami Khashmel"
@@ -10,12 +10,11 @@ nav = [
   { "Home" = "index.md" },
   { "RK Tools" = [
     { "Overview" = "tools/index.md" },
+    { "ContainerForensics" = "tools/containerforensics.md" },
     { "SyntheticTrace" = "tools/synthetictrace.md" },
     { "ForensicELA" = "tools/forensicela.md" },
     { "VoiceForge-Detect" = "tools/voiceforge-detect.md" },
-    { "ContainerForensics" = "tools/containerforensics.md" },
     { "DeepArtifactDB" = "tools/deepartifactdb.md" },
-    { "SynthReportGen" = "tools/synthreportgen.md" },
   ]},
   { "Blog" = "blog/index.md" },
   { "About" = "about.md" },

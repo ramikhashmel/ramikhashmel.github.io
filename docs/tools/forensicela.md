@@ -1,40 +1,48 @@
 # ForensicELA
 
-**Batch Error Level Analysis processor with configurable methodology and court-ready forensic output.**
+**Status: Research prototype**
+
+ForensicELA examines images and video frames using Error Level Analysis across multiple, configurable compression levels.
+
+ForensicELA is an open-source forensic triage instrument designed to support examiner review of potential image manipulation. It does not issue final authenticity opinions. It identifies technical features, inconsistencies, or artifacts that may warrant further analysis.
 
 [GitHub Repository](https://github.com/ramikhashmel/ForensicELA){ .md-button }
 
 ---
 
-## The Problem
+## What It Examines
 
-Current ELA practice requires manual browser-based uploads, one image at a time, at a single compression level. Screenshots are not forensic exhibits. ForensicELA processes batches automatically across multiple compression levels and produces numbered forensic exhibits.
+- Error Level Analysis response across a configurable range of compression levels
+- Regions whose recompression behaviour differs from the surrounding image
+- Batch-level anomaly ranking across an image set
+- Threshold-flagged regions, documented with pixel coordinates
 
 ## What It Produces
 
-- Numbered forensic exhibit images with embedded methodology
-- Batch summary report with anomaly rankings
-- Threshold flag log with pixel coordinates
-- All outputs carry tool name, version, parameters, and case reference field
+- Methodology-documented, numbered exhibit images
+- A batch summary report with anomaly rankings
+- A threshold flag log with pixel coordinates
+- Tool name, version, parameters, analysis timestamp, and a case reference field on every output
 
-## Installation
+## Scope Limitation
+
+This tool supports forensic triage and examiner-led analysis. A finding is not, by itself, an authentication opinion. A clean result does not prove authenticity, and a flagged result does not prove manipulation.
+
+## Availability
+
+**GitHub:** [github.com/ramikhashmel/ForensicELA](https://github.com/ramikhashmel/ForensicELA)
+
+**Install (from source):**
 
 ```bash
 pip install git+https://github.com/ramikhashmel/ForensicELA.git
 ```
 
-## Usage
+**Usage:**
 
 ```bash
-# Analyse a single image
-forensicela --input evidence.jpg --output report/
-
-# Analyse a directory
-forensicela --input images/ --output report/
-
-# Configure compression levels and threshold
 forensicela --input evidence.jpg --output report/ --levels 75,85,95 --threshold 0.15
 ```
 
 !!! note
-    ForensicELA is a screening signal. Findings should be interpreted alongside other analytical pipelines.
+    ForensicELA is a research prototype and a screening signal. Findings should be interpreted alongside other analytical methods.

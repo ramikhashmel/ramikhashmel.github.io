@@ -1,10 +1,20 @@
+---
+description: Open-source forensic instrumentation for multimedia authentication, video provenance analysis, and synthetic media examination. Built around transparent methodology and examiner-led review.
+---
+
 # RK Tools
 
-Open-source forensic instrumentation for multimedia authentication practitioners.
+Open-source forensic instrumentation for multimedia authentication and provenance analysis.
 
-RK Tools is a suite of analysis tools built specifically for the detection and authentication of AI-generated and synthetic media. Each tool fills a gap in the existing open-source forensic toolkit — producing methodology-documented, court-ready output rather than black-box confidence scores.
+RK Tools is a developing suite of analysis tools for examining AI-generated, synthetic, and structurally modified media.
 
-All tools are free, open-source (MIT licence), and available on GitHub.
+The tools are designed around recognized forensic principles, SWGDE guidance, ISO/IEC digital evidence principles, relevant media file format specifications, peer-reviewed research, and practical examiner workflows.
+
+Each tool is built to produce transparent, methodology-documented, report-ready output — not black-box confidence scores or unsupported conclusions.
+
+The goal is not to replace examiner judgment with a score. The goal is to make technical findings transparent, reproducible, and explainable.
+
+All tools are free, open-source, and available on GitHub as they are released.
 
 ---
 
@@ -12,18 +22,13 @@ All tools are free, open-source (MIT licence), and available on GitHub.
 
 | Tool | Status | Purpose |
 |---|---|---|
-| [SyntheticTrace](synthetictrace.md) | In development | Multi-signal deepfake detection — DCT, FFT, and PRNU analysis in one pipeline |
-| [ForensicELA](forensicela.md) | In development | Batch Error Level Analysis with configurable methodology and court-ready output |
-| [VoiceForge-Detect](voiceforge-detect.md) | In development | Audio deepfake and voice cloning detection via spectral and formant analysis |
-| [ContainerForensics](containerforensics.md) | In development | Binary-level MPEG-4 container structure analysis for provenance examination |
-| [DeepArtifactDB](deepartifactdb.md) | In development | Open reference database of generative model artifact signatures |
-| [SynthReportGen](synthreportgen.md) | In development | SWGDE-aligned forensic report section generator |
+| [ContainerForensics](containerforensics.md) | Released / Active development | Binary-level MPEG-4 container structure analysis for video provenance examination |
+| [SyntheticTrace](synthetictrace.md) | Research prototype | Multi-signal deepfake detection using DCT, FFT, PRNU, and related artifact analysis methods |
+| [ForensicELA](forensicela.md) | Research prototype | Batch Error Level Analysis with configurable methodology and report-ready output |
+| [VoiceForge-Detect](voiceforge-detect.md) | Planned | Audio deepfake and voice cloning detection using spectral and formant-based analysis |
+| [DeepArtifactDB](deepartifactdb.md) | Planned | Open reference database of generative model artifact signatures |
 
----
-
-## Download All RK Tools
-
-All tools are hosted on GitHub. Each tool page includes pip installation instructions and usage examples.
+Each released tool page includes installation instructions, usage examples, methodology notes, and sample outputs where available.
 
 [github.com/ramikhashmel](https://github.com/ramikhashmel)
 
@@ -31,8 +36,14 @@ All tools are hosted on GitHub. Each tool page includes pip installation instruc
 
 ## Design Principles
 
-**Transparency over scores.** Every tool produces documented findings with cited methodology — not a percentage confidence score. Scores are not cross-examinable. Documented findings are.
+**Transparency over scores.**
+Every tool is designed to produce documented findings with cited methodology — not black-box confidence scores or unsupported conclusions. Scores are difficult to scrutinize. Documented findings can be examined, challenged, and reproduced.
 
-**Court-ready output.** Every tool output includes the tool name, version, parameters used, and analysis timestamp — the minimum fields required for forensic report documentation.
+**Report-ready output.**
+Tool outputs are designed to support examiner review and forensic reporting. Outputs include the tool name, version, parameters used, analysis timestamp, and relevant methodology notes where applicable.
 
-**Open methodology.** All detection methods are based on published peer-reviewed research, cited in every tool's output and documentation. No proprietary algorithms.
+**Open methodology.**
+Detection and analysis methods are based on published standards, peer-reviewed research, and documented forensic practice. Tool-specific methodology notes cite the technical basis behind each analysis method.
+
+**Examiner-led interpretation.**
+RK Tools do not issue final authenticity opinions. They identify technical features, inconsistencies, and artifacts that may warrant further examination by a qualified examiner.

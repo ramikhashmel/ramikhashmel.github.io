@@ -1,51 +1,49 @@
 # SyntheticTrace
 
-**Multi-signal deepfake detection toolkit for forensic examiners.**
+**Status: Research prototype**
+
+SyntheticTrace examines still images and video frames for artifacts associated with AI-generated and synthetically manipulated media.
+
+SyntheticTrace is an open-source forensic triage instrument designed to support examiner review of suspected AI-generated and synthetic imagery. It does not issue final authenticity opinions. It identifies technical features, inconsistencies, or artifacts that may warrant further analysis.
 
 [GitHub Repository](https://github.com/ramikhashmel/SyntheticTrace){ .md-button }
-[Companion Post](../blog/posts/why-gans-leave-frequency-fingerprints.md){ .md-button .md-button--secondary }
 
 ---
 
-## The Problem
+## What It Examines
 
-Forensic examiners authenticating suspected AI-generated media have no open-source tool that runs multiple independent detection signals in a single pipeline and produces annotated, court-ready output with cited methodology. SyntheticTrace fills that gap.
+- DCT coefficient distributions for quantisation patterns inconsistent with single-generation capture
+- Frequency-domain (FFT) spectra for periodic peaks associated with GAN upsampling architectures
+- PRNU sensor-noise residuals for disruption at potential manipulation boundaries
+- Related artifact signals combined across a configurable multi-signal pipeline
 
 ## What It Produces
 
-- Annotated per-frame analysis report (HTML)
-- DCT coefficient visualisations
-- Frequency domain FFT spectrum plots
-- PRNU noise residual heatmaps
-- Methodology appendix with embedded research citations
-- JSON output for downstream processing
+- A methodology-documented, annotated per-frame analysis report
+- DCT, FFT, and PRNU visualisations
+- A technical finding summary with relevant artifact tables
+- A methodology appendix with embedded research citations
+- Tool version, parameters, and analysis timestamp, with JSON output for downstream processing
 
-## Installation
+## Scope Limitation
+
+This tool supports forensic triage and examiner-led analysis. A finding is not, by itself, an authentication opinion. A clean result does not prove authenticity, and a flagged result does not prove manipulation.
+
+## Availability
+
+**GitHub:** [github.com/ramikhashmel/SyntheticTrace](https://github.com/ramikhashmel/SyntheticTrace)
+
+**Install (from source):**
 
 ```bash
 pip install git+https://github.com/ramikhashmel/SyntheticTrace.git
 ```
 
-## Usage
+**Usage:**
 
 ```bash
-# Analyse a video file
 synthetictrace --input evidence.mp4 --output report/
-
-# Analyse a directory of images
-synthetictrace --input images/ --output report/ --mode images
-
-# Run a specific pipeline
-synthetictrace --input evidence.mp4 --output report/ --pipeline dct
 ```
 
-## Pipelines
-
-| Pipeline | Detects |
-|---|---|
-| DCT Coefficient Analysis | Quantisation artifacts inconsistent with authentic single-generation capture |
-| Frequency Domain (FFT) | Spectral peaks characteristic of GAN upsampling architectures |
-| PRNU Noise Residual | Disruption of camera sensor noise fingerprint at manipulation boundaries |
-
 !!! note
-    SyntheticTrace produces documented findings for examiner interpretation. It does not produce a verdict.
+    SyntheticTrace is a research prototype. Methods are based on published research and are intended to support examiner interpretation, not to return a verdict.

@@ -1,24 +1,22 @@
+---
+description: Forensic video and multimedia authentication practitioner building open-source tools for deepfake detection, video provenance analysis, and methodology-documented forensic review.
+---
+
 # Rami Khashmel
 
-Forensic video examiner specialising in the authentication of AI-generated, deepfake, and synthetically manipulated video, image, and audio evidence.
+Forensic video and multimedia authentication practitioner focused on AI-generated, deepfake, and synthetically manipulated video, image, and audio evidence.
 
-I build open-source forensic tools for the multimedia authentication community and write about deepfake detection methodology at a practitioner level.
+I build open-source forensic tools for multimedia authentication and provenance analysis, designed around recognized forensic principles, published research, and practical examiner workflows.
+
+I also write about deepfake detection, video provenance, and forensic methodology at a practitioner level.
 
 ---
 
 ## RK Tools
 
-A suite of open-source forensic analysis tools built for multimedia authentication practitioners. Each tool fills a specific gap in the current open-source forensic toolkit — producing documented, court-ready output rather than confidence scores.
+A developing suite of open-source forensic analysis tools for multimedia authentication and provenance analysis.
+
+Each tool is designed to address a specific gap in the current open-source forensic toolkit — producing transparent, methodology-documented, report-ready output that supports examiner review, reporting, and further analysis.
 
 [View all RK Tools](tools/index.md){ .md-button }
-
----
-
-## Latest Posts
-
-- [Why Generative Adversarial Networks Leave Fingerprints in the Frequency Domain](blog/posts/why-gans-leave-frequency-fingerprints.md)
-- [DCT Coefficient Distribution as a Forensic Signal](blog/posts/dct-coefficient-forensics.md)
-- [Metadata Consistency Analysis in Video Authentication](blog/posts/metadata-consistency-analysis.md)
-- [PRNU Noise as a Source Camera Signature](blog/posts/prnu-noise-camera-fingerprinting.md)
-
-[All posts](blog/index.md)
+[Read the Blog](blog/index.md){ .md-button .md-button--secondary }

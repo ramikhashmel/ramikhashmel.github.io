@@ -1,46 +1,35 @@
 # VoiceForge-Detect
 
-**Audio deepfake and voice cloning detection toolkit for forensic audio analysis.**
+**Status: Planned**
+
+VoiceForge-Detect examines audio evidence for indicators of synthetic generation, voice cloning, and splicing.
+
+VoiceForge-Detect is an open-source forensic triage instrument designed to support examiner review of suspected synthetic or manipulated audio. It does not issue final authenticity opinions. It identifies technical features, inconsistencies, or artifacts that may warrant further analysis.
 
 [GitHub Repository](https://github.com/ramikhashmel/VoiceForge-Detect){ .md-button }
 
 ---
 
-## The Problem
+## What It Examines
 
-No open-source tool analyses audio evidence for multiple deepfake indicators in a single pipeline and produces annotated forensic exhibits. Academic prototypes require complex ML setup. Commercial tools produce one score with no methodology.
+- Spectral discontinuities at potential splice points
+- Formant trajectories for transitions associated with voice cloning
+- Codec and re-encoding signatures relative to stated provenance
+- Background-noise consistency across the recording
 
 ## What It Produces
 
-- Annotated waveform exhibits per analysis pipeline
-- Splice-point flag log with millisecond-precision timestamps
-- Codec metadata inconsistency report
-- HTML summary formatted for court use
+- Methodology-documented, annotated waveform exhibits per analysis method
+- A splice-point flag log with millisecond-precision timestamps
+- A codec metadata consistency summary
+- Tool version, parameters, and analysis timestamp on every output
 
-## Installation
+## Scope Limitation
 
-```bash
-pip install git+https://github.com/ramikhashmel/VoiceForge-Detect.git
-```
+This tool supports forensic triage and examiner-led analysis. A finding is not, by itself, an authentication opinion. A clean result does not prove authenticity, and a flagged result does not prove manipulation.
 
-## Usage
+## Availability
 
-```bash
-# Analyse an audio file
-voiceforge --input evidence.wav --output report/
+VoiceForge-Detect is planned and not yet released. Installation and usage instructions will be published here when the first release is available.
 
-# Extract and analyse audio from video
-voiceforge --input evidence.mp4 --output report/ --mode video
-```
-
-## Pipelines
-
-| Pipeline | Detects |
-|---|---|
-| Spectral Flux Analysis | Discontinuities at splice points |
-| Formant Trajectory Analysis | Unnatural vocal tract transitions indicating voice cloning |
-| Codec Fingerprinting | Re-encoding signatures inconsistent with stated provenance |
-| Noise Consistency Analysis | Background noise anomalies indicating manipulation |
-
-!!! note
-    VoiceForge-Detect produces documented findings for examiner interpretation. It does not produce a verdict.
+**GitHub:** [github.com/ramikhashmel/VoiceForge-Detect](https://github.com/ramikhashmel/VoiceForge-Detect)

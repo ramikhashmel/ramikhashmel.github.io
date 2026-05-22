@@ -1,14 +1,14 @@
 # DeepArtifactDB
 
-**Open reference database of generative model artifact signatures with forensic annotation.**
+**Status: Planned**
+
+DeepArtifactDB is a reference database of generative-model artifact signatures with forensic annotation.
+
+DeepArtifactDB is an open-source forensic reference resource designed to support examiner review of generative-model artifact signatures. It does not issue final authenticity opinions. It documents technical artifact signatures that examiners may use to identify features warranting further analysis.
 
 [GitHub Repository](https://github.com/ramikhashmel/DeepArtifactDB){ .md-button }
 
 ---
-
-## The Problem
-
-No publicly maintained, forensically annotated reference database of AI-generated media artifact signatures exists. Academic papers describe artifacts in isolation. DeepArtifactDB consolidates them in a structured, version-controlled, citable format — designed to be cited in court reports as a reference standard.
 
 ## What It Contains
 
@@ -20,35 +20,23 @@ Each entry documents one artifact signature from one generation method:
 | Artifact Description | Precise technical description |
 | Tool Output Examples | Annotated RK Tools outputs demonstrating the artifact |
 | Academic Basis | Peer-reviewed citations |
-| Forensic Interpretation | Evidentiary context |
+| Forensic Interpretation | Evidentiary context, with known limitations |
 | Limitations | Known false positives and adversarial countermeasures |
 
-## Installation
+## What It Produces
 
-```bash
-pip install git+https://github.com/ramikhashmel/DeepArtifactDB.git
-```
+- Searchable, version-controlled artifact entries
+- Methodology-documented annotations with peer-reviewed citations
+- Citable exports for reference in forensic reporting
 
-Or clone for offline use:
+## Scope Limitation
 
-```bash
-git clone https://github.com/ramikhashmel/DeepArtifactDB.git
-```
+This resource supports forensic triage and examiner-led analysis. A reference entry documents a known artifact signature; it is not, by itself, an authentication opinion. The presence of a documented artifact does not prove manipulation, and its absence does not prove authenticity.
 
-## Usage
+## Availability
 
-```bash
-# Search by generation method
-deepartifactdb --search "StableDiffusion"
+DeepArtifactDB is planned and not yet released. Installation and usage instructions will be published here when the first release is available.
 
-# Export an entry for report citation
-deepartifactdb --export "facswap-boundary-warp" --format markdown
-```
+**GitHub:** [github.com/ramikhashmel/DeepArtifactDB](https://github.com/ramikhashmel/DeepArtifactDB)
 
-## Citing in Forensic Reports
-
-```
-Khashmel, R. (2026). DeepArtifactDB: Generative Model Artifact Reference Database.
-Entry: [entry-id], Version [version]. Retrieved [date].
-https://github.com/ramikhashmel/DeepArtifactDB
-```
+When citing the database in a forensic report, include the author, database name, the entry ID and version as listed in the database, the retrieval date, and the repository URL.
