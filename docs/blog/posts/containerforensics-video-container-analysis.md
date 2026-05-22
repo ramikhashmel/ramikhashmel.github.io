@@ -29,7 +29,7 @@ When a video is re-encoded, edited, or synthetically generated, the container st
 
 ---
 
-![Atom Structure Map showing the complete MP4 box hierarchy colour-coded by finding severity](../assets/blog/containerforensics/atom_structure_map.png)
+![Atom Structure Map showing the complete MP4 box hierarchy colour-coded by finding severity](../../assets/blog/containerforensics/atom_structure_map.png)
 *The atom hierarchy of an MP4 file read at the binary level. Every box has a type, a size, and a position. This structure encodes information about how the file was created and processed.*
 
 ---
@@ -78,7 +78,7 @@ A triage finding is a prompt for further examination — not an authentication o
 
 ---
 
-![TRIAGE RESULT summary showing 2 NOTE, 1 FLAG, 0 PRIORITY REVIEW findings with disclaimer](../assets/blog/containerforensics/triage_result_summary.png)
+![TRIAGE RESULT summary showing 2 NOTE, 1 FLAG, 0 PRIORITY REVIEW findings with disclaimer](../../assets/blog/containerforensics/triage_result_summary.png)
 *The triage report opens with a TRIAGE RESULT count and a prominent disclaimer. Every finding is documented with severity, technical detail, and citation.*
 
 ---
@@ -97,7 +97,7 @@ The file was later confirmed to be AI-generated. Container analysis did not prov
 
 ---
 
-![M5 FLAG finding card showing Lavf encoder string, Hall 2015 citation, and forensic significance](../assets/blog/containerforensics/m5_finding_card.png)
+![M5 FLAG finding card showing Lavf encoder string, Hall 2015 citation, and forensic significance](../../assets/blog/containerforensics/m5_finding_card.png)
 *The M5 finding — post-processing software signature identified. The encoder string is documented verbatim, cited to Hall (2015) and ISO/IEC 14496-12, and given forensic significance that leads with innocent explanations.*
 
 ---
@@ -120,7 +120,7 @@ The exact tool version, Python version, all dependency versions, and the device 
 
 ---
 
-![Case Information section showing SHA-256 hash, tool version, file size, and container type](../assets/blog/containerforensics/case_information_header.png)
+![Case Information section showing SHA-256 hash, tool version, file size, and container type](../../assets/blog/containerforensics/case_information_header.png)
 *Every report records the SHA-256 hash of the input file, the exact tool and dependency versions, and confirms the input was not modified.*
 
 ---
